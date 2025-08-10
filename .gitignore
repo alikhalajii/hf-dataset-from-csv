@@ -1,0 +1,4 @@
+data/
+.venv/
+my_dataset*
+*.csv
